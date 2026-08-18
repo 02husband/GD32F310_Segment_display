@@ -1,33 +1,16 @@
-# Keil MDK build outputs
+# Keil MDK build artifacts
 Project/Objects/
 Project/Listings/
 
-# Keil user-specific files
-*.uvoptx
+# Keil project user-specific files
 *.uvguix.*
+*.uvoptx
+*.scvd
 
 # JLink
-JLinkLog.txt
-JLinkSettings.ini
-
-# Build artifacts
-*.o
-*.d
-*.crf
-*.axf
-*.htm
-*.map
-*.lst
-*.lnp
-*.sct
-*.dep
-*.iex
-*.build_log.htm
-
-# IDE
-*.scvd
+*.txt
+*.ini
 
 # OS
 Thumbs.db
-desktop.ini
-.DS_Store
+Desktop.ini
